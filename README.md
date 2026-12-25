@@ -27,3 +27,9 @@ I am always looking for new challenges where I can apply what I have learned to 
 </p>
 
 ![snake gif](https://github.com/Levi-de-Souza-Cavalcanti-Dev/Levi-de-Souza-Cavalcanti-Dev/blob/output/github-contribution-grid-snake.gif)
+
+<p align="center">
+  <img alt="Random dog" src="https://placedog.net/500/300?random" width="500" />
+  <br>
+  <a href="https://github.com/Levi-de-Souza-Cavalcanti-Dev"><img alt="Another dog" src="https://img.shields.io/badge/🐶_Another_dog!-8A2BE2?style=for-the-badge" /></a>
+</p>
