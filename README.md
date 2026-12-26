@@ -34,13 +34,13 @@ I am always looking for new challenges where I can apply what I have learned to 
 ![snake gif](https://github.com/Levi-de-Souza-Cavalcanti-Dev/Levi-de-Souza-Cavalcanti-Dev/blob/output/github-contribution-grid-snake.gif)
 
 <p align="center">
-  <img alt="Random dog" src="https://placedog.net/500/300?random" width="500" />
+  <img alt="Random dev quote" src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dracula" />
   <br>
-  <a href="https://github.com/Levi-de-Souza-Cavalcanti-Dev"><img alt="Another dog" src="https://img.shields.io/badge/🐶_Another_dog!-8A2BE2?style=for-the-badge" /></a>
+  <img alt="Random dev joke" src="https://readme-jokes.vercel.app/api?theme=dracula" />
 </p>
 
 <p align="center">
-  <img alt="Random dev joke" src="https://readme-jokes.vercel.app/api?theme=dracula" />
+  <img alt="Random dog" src="https://placedog.net/500/300?random" width="500" />
   <br>
-  <img alt="Random dev quote" src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dracula" />
+  <sub>🐶 A new dog every minute</sub>
 </p>
